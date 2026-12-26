@@ -34,4 +34,5 @@ nativephp.json
 /database/native-quran-reader.json
 nativephp.lock
 .DS_Store
-/APP_FLUTTER_sahm-main
+
+.idea
