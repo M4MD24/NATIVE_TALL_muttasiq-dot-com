@@ -18,7 +18,7 @@
         "laravel-vite-plugin": "^3.1.0",
         "playwright": "^1.59.1",
         "prettier": "^3.7.4",
-        "vite": "^8.0.16"
+        "vite": "8.1.7"
     },
     "dependencies": {
         "@formkit/auto-animate": "^0.9.0",
@@ -26,13 +26,13 @@
         "@tailwindcss/forms": "^0.5.11",
         "@tailwindcss/typography": "^0.5.19",
         "animejs": "^4.2.2",
-        "axios": "^1.16.1",
+        "axios": "1.22.0",
         "color": "^5.0.3",
         "concurrently": "^10.0.3",
         "dayjs": "^1.11.19",
         "dayjs-hijri": "^1.0.1",
         "fitty": "^2.4.2",
-        "laravel-hot-refresh": "^1.0.7",
+        "laravel-hot-refresh": "git+https://github.com/GoodM4ven/PACKAGE_LARAVEL_hot-refresh.git#ba3bcb63ae8c686ff6eb66c8a07a9044b2feba24",
         "ldrs": "^1.1.9",
         "tailwindcss": "^4.2.0",
         "tippy.js": "^6.3.7",

@@ -21,6 +21,9 @@
 /.agents
 /.credentials
 /.playwright-mcp
+/.php-local.ini
+/.php-local-router.php
+/composer.phar
 /build
 /public/css
 /public/fonts
