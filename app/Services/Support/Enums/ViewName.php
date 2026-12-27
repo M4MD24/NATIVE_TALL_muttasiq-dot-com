@@ -16,4 +16,5 @@ enum ViewName: string
     case QuranAppTadabbur = 'quran-app-tadabbur';
     case SunnaGate = 'sunna-gate';
     case SunnaIstihamApp = 'sunna-istiham-app';
+    case ZakahCalculator = 'zakah-calculator';
 }

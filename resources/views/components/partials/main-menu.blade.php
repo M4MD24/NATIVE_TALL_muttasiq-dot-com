@@ -102,6 +102,11 @@
                     :iconClasses="'scale-[1.15]'"
                     :caption="arabic_text('المحفوظات')"
                 />
+                <x-main-menu.item
+                    :iconName="'heroicon-o-calculator'"
+                    :caption="arabic_text('الزكاة')"
+                    :onClickCallback="'() => ($viewNav(`zakah-calculator`))'"
+                />
             </x-main-menu>
         </div>
     </div>

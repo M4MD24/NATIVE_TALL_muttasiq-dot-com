@@ -112,6 +112,10 @@
             --main-menu-item-index: 8;
         }
 
+        [data-main-menu-item]:nth-child(10) {
+            --main-menu-item-index: 9;
+        }
+
         [data-main-menu-exiting='true'] [data-main-menu-item] {
             opacity: 0;
             transform: scale(0.72);

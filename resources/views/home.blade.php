@@ -63,6 +63,7 @@
                                 'sunna-istiham-app': {},
                             },
                         },
+                        'zakah-calculator': {},
                     },
                 },
             },
@@ -106,6 +107,10 @@
                 },
                 'sunna-istiham-app': {
                     title: @js(view_title(\App\Services\Support\Enums\ViewName::SunnaIstihamApp)),
+                    isOpen: false,
+                },
+                'zakah-calculator': {
+                    title: @js(view_title(\App\Services\Support\Enums\ViewName::ZakahCalculator)),
                     isOpen: false,
                 },
             },
@@ -614,6 +619,9 @@
             '#sunna-istiham-app': () => runHashAction(() => {
                 $dispatch('switch-view', { to: 'sunna-istiham-app' });
             }),
+            '#zakah-calculator': () => runHashAction(() => {
+                $dispatch('switch-view', { to: 'zakah-calculator' });
+            }),
         }"
         x-on:switch-view.window="applyViewState($event.detail?.to)"
         x-on:auth-blink-reload.window="window.__authReloadInProgress = true; useFastTransitionDuration = false; isBlinkerShown = true; setTimeout(() => { const reloadUrl = $event.detail?.url; if (reloadUrl) { window.location.assign(reloadUrl); } else { window.location.reload(); } }, (defaultTransitionDurationInMs ?? 500))"
@@ -685,6 +693,7 @@
             />
             <x-partials.quran-app.index />
             <x-partials.sunna-app.index />
+            <x-partials.zakah-app.index />
         </main>
 
         <div

@@ -172,6 +172,7 @@ if (! function_exists('view_title')) {
             ViewName::QuranAppTadabbur => 'تدبّر الكتاب',
             ViewName::SunnaGate => 'السنن',
             ViewName::SunnaIstihamApp => 'الاستهام',
+            ViewName::ZakahCalculator => 'حاسبة الزكاة',
         };
 
         return arabic_text("$appName | $title");

@@ -7,7 +7,7 @@ it('renders the home shell, validates core controls, and persists color scheme b
 
     resetBrowserState($page);
 
-    $page->assertScript("document.querySelectorAll('[data-main-menu-item]').length", 9);
+    $page->assertScript("document.querySelectorAll('[data-main-menu-item]').length", 10);
 
     waitForScript($page, mainMenuDataScript('data.isTouchDevice !== null'), true);
     $isTouch = $page->script(mainMenuDataScript('data.isTouchDevice'));
@@ -22,6 +22,7 @@ it('renders the home shell, validates core controls, and persists color scheme b
         'التعلم',
         'الدواء',
         'المحفوظات',
+        'الزكاة',
     ];
 
     foreach ($captions as $caption) {
